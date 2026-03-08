@@ -1,0 +1,20 @@
+# REST APIs
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+flask==3.0.3
+flask-cors==4.0.0
+
+# Web Scraping
+beautifulsoup4==4.12.3
+selenium==4.18.1
+requests==2.31.0
+
+# Databases
+sqlalchemy
+psycopg[binary]>=3.2.0
+pymongo==4.6.1
+
+# Data validation & env
+pydantic
+pydantic-settings
+python-dotenv==1.0.1
